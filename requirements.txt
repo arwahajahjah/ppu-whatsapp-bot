@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+whoosh
+requests
+twilio
+python-multipart
+httpx
